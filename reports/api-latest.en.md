@@ -2,7 +2,7 @@
 
 [简体中文](api-latest.zh-CN.md) · [Project home](../README.md) · [API history CSV](../data/api/model_iq_history.csv) · [Monitor status](../data/api/monitor_status.json)
 
-**Last successful check:** `2026-12-11T02:02:00+00:00`  
+**Last successful check:** `2026-12-11T18:18:52+00:00`  
 **Current API snapshot:** `3766119b344a35aa`  
 **Source observation:** `2026-12-03T08:10:47.692897+00:00`  
 **New snapshot detected:** no; the source returned the same snapshot  
